@@ -1,5 +1,6 @@
 //Step1. Implement a function to check if the user supplied value is equal to the hard coded value.
 using System.Net;
+using System.Text.RegularExpressions;
 
 Random r = new Random();
 
@@ -19,9 +20,18 @@ while (!userHasGuessed)
 {
     nbTries++;
     Console.Write("Your try: ");
-    int userNumber = int.Parse(Console.ReadLine());
-    userHasGuessed = userGuessed(userNumber);
-    Console.WriteLine($"Number guessed: {userHasGuessed}");
+
+    string input = Console.ReadLine();
+    var regex = new Regex(@"^\d{1,10}$");
+    Match match = regex.Match(input);
+    if (match.Success)
+    {
+        int userNumber = int.Parse(input);
+        userHasGuessed = userGuessed(userNumber);
+        Console.WriteLine($"Number guessed: {userHasGuessed}");
+    }
+
+
 }
 Console.WriteLine($"You guessed in {nbTries} tries.");
 

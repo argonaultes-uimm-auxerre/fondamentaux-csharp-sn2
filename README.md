@@ -72,6 +72,8 @@ Refactoriser le code pour faire en sorte que la fonction `doSomeCalculations` pr
 
 `void doSomeCalculation(int a, int b)`
 
+Pour compléter l'affichage des valeurs min et max, la documentation renseigne sur les [caractéristiques des différents types](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/integral-numeric-types).
+
 ## Suite
 
 Nous créons des applications basées sur un projet (Project-based apps) : `csproj`

@@ -31,7 +31,10 @@ git add introduction/hello.cs
 git commit -m "exercice 1 done"
 ```
 
+Quelques outils complémentaires pour utiliser GIT
 
+* [GitKraken](https://www.gitkraken.com/)
+* [SourceTree](https://www.sourcetreeapp.com/)
 
 ## Introduction
 

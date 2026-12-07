@@ -24,5 +24,3 @@ string msg = $"Hello {city}, the weather is {weather}";
 bool msgContainsSomeTxt = msg.Contains("wea");
 //Utiliser la méthode Contains pour afficher si la chaine construire contient la suite de caractères `wea`
 Console.WriteLine($"The msg contains: {msgContainsSomeTxt}");
-
-

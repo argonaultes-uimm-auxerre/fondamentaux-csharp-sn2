@@ -38,13 +38,39 @@ Quelques outils complémentaires pour utiliser GIT
 
 ## Introduction
 
+### Chaine de caractère hello
+
 Le dossier introduction permet de montrer comment créer des applications basées sur un unique fichier. (File-based apps)
 
 ```bash
 dotnet run hello.cs
 ```
 
+### Travail avec les nombres et fonctions
 
+créer une fonction qui ne renvoie rien qui déclenche 2 calculs en s'appuyant sur 3 variables a, b, c
+
+`void doSomeCalculations()`
+
+a => 24, b => 12, c => résultat du calcul
+
+Addition et afficher le message suivant : `La somme de a et b est : 36`
+Utiliser l'interpolation et stocker le résultat dans c.
+Utiliser l'interpolation sans passer par la variable c.
+
+Multiplication et affficher le message suivant : `Le produit de a et b est : `
+Utiliser l'interpolation et stocker le résultat dans c.
+Utiliser l'interpolation sans passer par la variable c.
+
+Demander à l'utilisateur de saisir 2 nombres entiers via la console et utiliser ces 2 nombres à la place des valeurs initiales a et b.
+
+`Console.ReadLine()`
+
+Réaliser la conversion de la chaine de caractère en entier.
+
+Refactoriser le code pour faire en sorte que la fonction `doSomeCalculations` prenne en paramètre les valeurs à utiliser pour les 2 calculs.
+
+`void doSomeCalculation(int a, int b)`
 
 ## Suite
 

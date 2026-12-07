@@ -1,9 +1,39 @@
 //Step1. Implement a function to check if the user supplied value is equal to the hard coded value.
+using System.Net;
+
+Random r = new Random();
+
+int numberToGuess = r.Next(10);
+int nbTries = 0;
+Console.WriteLine(numberToGuess);
+
+bool userGuessed(int userNumber)
+{
+    return userNumber == numberToGuess;
+}
+
+bool userHasGuessed = false;
 
 //Step2. Do not exit while the user did not guess the number
-// while (condition)
+while (!userHasGuessed)
+{
+    nbTries++;
+    Console.Write("Your try: ");
+    int userNumber = int.Parse(Console.ReadLine());
+    userHasGuessed = userGuessed(userNumber);
+    Console.WriteLine($"Number guessed: {userHasGuessed}");
+}
+Console.WriteLine($"You guessed in {nbTries} tries.");
+
+// class TestNumber
 // {
-    
+//     private int number;
+//     public TestNumber(int number)
+//     {
+//         this.number = number;
+//     }
+
+
 // }
 
 //Step3. Generate a random number instead of hard coding a number

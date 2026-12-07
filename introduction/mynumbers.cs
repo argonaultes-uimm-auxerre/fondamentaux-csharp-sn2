@@ -20,3 +20,17 @@ inputUser = Console.ReadLine();
 int b = int.Parse(inputUser);
 
 doSomeCalculations(a, b);
+
+void displayMinAndMaxInt()
+{
+    
+}
+
+displayMinAndMaxInt();
+
+void displayMinAndMaxDecimal()
+{
+    
+}
+
+displayMinAndMaxDecimal();

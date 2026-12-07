@@ -74,6 +74,14 @@ Refactoriser le code pour faire en sorte que la fonction `doSomeCalculations` pr
 
 Pour compléter l'affichage des valeurs min et max, la documentation renseigne sur les [caractéristiques des différents types](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/integral-numeric-types).
 
+Quelle est la valeur la plus petite possible d'un entier non signé ?
+
+`0`
+
+### Travail avec les ruptures de séquence et itérations
+
+
+
 ## Suite
 
 Nous créons des applications basées sur un projet (Project-based apps) : `csproj`

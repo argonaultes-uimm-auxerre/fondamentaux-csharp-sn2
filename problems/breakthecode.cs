@@ -41,16 +41,19 @@ int getPinLength()
     return pin.Length - 1;
 }
 
-Console.WriteLine(getPinLength());
+void breakTheCode()
+{
+    int pinLength = getPinLength();
+    int[] input = new char[pinLength];
+    for (int i = 0 ; i < pinLength ; i++)
+    {
+        input[i] = '0';
+    }
+    
 
-// void breakTheCode()
-// {
-//     var input = new[]
-//     {
-        
-//     }
-// }
-
+    Console.WriteLine(string.Join("", input));
+}
+breakTheCode();
 // string user_pin = Console.ReadLine();
 
 // bool result = checkPin(user_pin);

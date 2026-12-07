@@ -86,6 +86,32 @@ Implémenter une solution qui permet de jouer à deviner un nombre généré al�
 
 Voir [Regex](https://learn.microsoft.com/en-us/dotnet/api/system.text.regularexpressions.regex.match?view=net-10.0).
 
+### Piece of cacke
+
+
+Un gâteau a été fabriqué à l’occasion d’une grande annonce. Nous ne savons pas laquelle mais des M&Ms de couleur différente ont été disposés selon un cercle sur le gâteau lui-même rond.
+
+Vous devez identifier le nombre maximal de parts qui peuvent être créées et qui sont identiques, c’est à dire avec les mêmes M&Ms dans le même ordre.
+
+Pour vous simplifier la vie, représenter les couleurs par des lettres.
+
+Proposer une solution sous la forme d’une fonction unique appelée solution dans un fichier `solution.cs` avec un paramètre unique représentant la séquence de couleurs inférieur à 200.
+Attention le découpage ne doit pas laisser de parts restantes sur le gâteau.
+Votre fonction ne doit pas dépasser 32000 caractères.
+
+```cs
+string cake = "aaaabbbb";
+```
+
+```cs
+pieceOfCake('abcabcabcabc')
+4
+pieceOfCake('abccbaabccba')
+2
+pieceOfCake('ababababa')
+1
+```
+
 ## Suite
 
 Nous créons des applications basées sur un projet (Project-based apps) : `csproj`

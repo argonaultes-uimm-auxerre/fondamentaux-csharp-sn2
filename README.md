@@ -80,7 +80,11 @@ Quelle est la valeur la plus petite possible d'un entier non signé ?
 
 ### Travail avec les ruptures de séquence et itérations
 
+Implémenter une solution qui permet de jouer à deviner un nombre généré aléatoirement.
 
+### Regex
+
+Voir [Regex](https://learn.microsoft.com/en-us/dotnet/api/system.text.regularexpressions.regex.match?view=net-10.0).
 
 ## Suite
 

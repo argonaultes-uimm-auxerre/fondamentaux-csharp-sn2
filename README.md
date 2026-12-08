@@ -128,6 +128,10 @@ Votre application doit demander à l'utilisation le nombre de vaisseaux ainsi qu
 
 Implémenter une alternative en lisant un fichier de paramètres des vaisseaux et de la course. Le fichier a pour format le CSV puis le YAML.
 
+Pour la création d'applications dans différents formats, voir la [documentation](https://learn.microsoft.com/en-us/visualstudio/get-started/csharp/?view=visualstudio).
+
+Et pour aller plus dans l'utilisation de solutiosn C# dans VS Code / Codium, utiliser l'extension jakubkozera.csharp-dev-tools
+
 ## Suite
 
 Nous créons des applications basées sur un projet (Project-based apps) : `csproj`

@@ -112,6 +112,21 @@ pieceOfCake('ababababa')
 1  
 ```
 
+## Programmation Orientée Objet
+
+Pour appliquer les quelques principes (encapsulation), créer une application de simulation de course de vaisseaux.
+
+Plusieurs vaisseaux peuvent s'inscrire à une course.
+
+Une course se déroule sur un circuit d'une certaine longueur. La course définit donc le nombre de tours sur ce circuit.
+
+Chaque vaisseau a une couleur, une vitesse max et une latence au démarrage.
+
+On est dans une simulation sans friction, donc une fois la latence terminée, le vaisseau atteint instantanément sa vitesse max.
+
+Votre application doit demander à l'utilisation le nombre de vaisseaux ainsi que ses caractéristiques avant de démarrer la course et de montrer à chaque tour la position des participants et afficher au final le podium.
+
+Implémenter une alternative en lisant un fichier de paramètres des vaisseaux et de la course. Le fichier a pour format le CSV puis le YAML.
 
 ## Suite
 

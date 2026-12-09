@@ -9,7 +9,7 @@ public class People
 
     public static void Save(People p)
     {
-        Console.WriteLine(p);
+        Console.WriteLine($"Saving people {{{p}}}");
     }
     override public string? ToString()
     {

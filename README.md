@@ -128,9 +128,28 @@ Votre application doit demander à l'utilisation le nombre de vaisseaux ainsi qu
 
 Implémenter une alternative en lisant un fichier de paramètres des vaisseaux et de la course. Le fichier a pour format le CSV puis le YAML.
 
+Ajouter le support d'héritage afin de factoriser du code entre différentes classes.
+
+Ajouter une classe Vehicle qui permet de déplacer suivant la vitesse de base. Et créer ensuite 2 classes enfants de Vehicle : ShipBoosted, qui multiplie par 1.1 (gain de 10%) sur la vitesse fournie, et ShipSnail, qui multiplie par 0.9 la vitesse fournie (perte de 10%).
+
+```cs
+class Race
+{
+    public void Subscribe(Vehicle ship)
+    {
+        this.Ships.Add(ship);
+    }
+}
+
+# code dans le main
+var behemoth = new ShipBoosted("behemoth", 10, "blue");
+behemoth.Move();
+var behemoth2 = new ShipSnail("behemoth2", 10, "red");
+```
+
 Pour la création d'applications dans différents formats, voir la [documentation](https://learn.microsoft.com/en-us/visualstudio/get-started/csharp/?view=visualstudio).
 
-Et pour aller plus dans l'utilisation de solutiosn C# dans VS Code / Codium, utiliser l'extension jakubkozera.csharp-dev-tools
+Et pour aller plus dans l'utilisation de solutions C# dans VS Code / Codium, utiliser l'extension jakubkozera.csharp-dev-tools
 
 ## Suite
 

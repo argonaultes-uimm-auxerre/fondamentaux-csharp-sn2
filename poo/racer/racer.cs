@@ -57,7 +57,7 @@ class Race
 {
     private Track Track;
     private int NbLaps;
-    private HashSet<ShipClass> Ships;
+    private HashSet<Vehicle> Ships;
 
     public Race(Track track, int nbLaps)
     {
@@ -86,9 +86,9 @@ class Test
         {
             Console.WriteLine($"{i}: {lines[i]}");
         }
-        var behemoth = new ShipClass("behemoth", 10, "blue");
+        var behemoth = new ShipBoosted("behemoth", 10, "blue");
         behemoth.Move();
-        var behemoth2 = new ShipClass("behemoth2", 10, "red");
+        var behemoth2 = new ShipSnail("behemoth2", 10, "red");
         Console.WriteLine(behemoth);
         Console.WriteLine(behemoth.ToString());
         Race race = new Race(null, 12);

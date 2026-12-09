@@ -34,6 +34,7 @@ class Test
         People john = new People("John Doe");
         PeoplePersistance.saveXML(john);
         PeoplePersistance.saveCSV(john);
+        //How to add a new format like JSON (inheritance)
     }
 }
 

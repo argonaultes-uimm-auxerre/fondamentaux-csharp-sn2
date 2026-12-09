@@ -40,6 +40,7 @@ class ShipClass
 
     public override bool Equals(object? obj)
     {
+        // cast un objet dans un autre type normalement compatible
         return this.Name.Equals(((ShipClass) obj).Name);
     }
 
@@ -47,6 +48,22 @@ class ShipClass
     {
         return $"Ship: name={this.Name}, color={this.Color}, speed={this.Speed}";
     }
+}
+
+class ShipBoosted : ShipClass
+{
+    public ShipBoosted(string name, int speed, string color) : base(name, (int) Math.Truncate(speed * 1.1), color)
+    {
+        
+    }
+}
+
+class ShipSnail : ShipClass
+{
+    public ShipSnail(string name, int speed, string color) : base(name, (int) Math.Truncate(speed * 0.9), "blue")
+    {
+    }
+    
 }
 class Track
 {
@@ -63,10 +80,10 @@ class Race
     {
         this.Track = track;
         this.NbLaps = nbLaps;
-        this.Ships = new HashSet<ShipClass>();
+        this.Ships = new HashSet<Vehicle>();
     }
 
-    public void Subscribe(ShipClass ship)
+    public void Subscribe(Vehicle ship)
     {
         this.Ships.Add(ship);
     }
@@ -88,13 +105,9 @@ class Test
         }
         var behemoth = new ShipBoosted("behemoth", 10, "blue");
         behemoth.Move();
-        var behemoth2 = new ShipSnail("behemoth2", 10, "red");
+        var behemoth2 = new ShipSnail("behemoth2", 10, "blue");
         Console.WriteLine(behemoth);
         Console.WriteLine(behemoth.ToString());
-        Race race = new Race(null, 12);
-        race.Subscribe(behemoth);
-        race.Subscribe(behemoth2);
-        Console.WriteLine(race.ToString());
-        Console.WriteLine(race);
+
     }
 }

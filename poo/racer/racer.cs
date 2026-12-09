@@ -1,6 +1,53 @@
 using System.IO;
-record class Ship(string Name, int Speed, string Color);
 
+record class Vehicle
+{
+    public virtual void Move()
+    {
+        Console.WriteLine("Move vehicle");
+    }
+}
+
+record class Ship(string Name, int Speed, string Color) : Vehicle
+{
+    public override void Move()
+    {
+        Console.WriteLine("Flying");
+    }
+}
+
+class ShipClass
+{
+    private string Name;
+    private string Color;
+    private int Speed;
+    public ShipClass(string name, int speed, string color)
+    {
+        this.Name = name;
+        this.Color = color;
+        this.Speed = speed;
+    }
+
+    public void Move()
+    {
+        Console.WriteLine("Move");
+    }
+
+    public override int GetHashCode()
+    {
+        return this.Name.GetHashCode();
+    }
+
+    public override bool Equals(object? obj)
+    {
+        return this.Name.Equals(((ShipClass) obj).Name);
+    }
+
+    public override string ToString()
+    {
+        return $"Ship: name={this.Name}, color={this.Color}, speed={this.Speed}";
+    }
+}
 class Track
 {
     private int Distance;
@@ -10,7 +57,24 @@ class Race
 {
     private Track Track;
     private int NbLaps;
-    private HashSet<Ship> Ships;
+    private HashSet<ShipClass> Ships;
+
+    public Race(Track track, int nbLaps)
+    {
+        this.Track = track;
+        this.NbLaps = nbLaps;
+        this.Ships = new HashSet<ShipClass>();
+    }
+
+    public void Subscribe(ShipClass ship)
+    {
+        this.Ships.Add(ship);
+    }
+
+    public override string ToString()
+    {
+        return $"Race: nbLaps={this.NbLaps}, nbShips={this.Ships.Count}";
+    }
 }
 
 class Test
@@ -22,5 +86,15 @@ class Test
         {
             Console.WriteLine($"{i}: {lines[i]}");
         }
+        var behemoth = new ShipClass("behemoth", 10, "blue");
+        behemoth.Move();
+        var behemoth2 = new ShipClass("behemoth2", 10, "red");
+        Console.WriteLine(behemoth);
+        Console.WriteLine(behemoth.ToString());
+        Race race = new Race(null, 12);
+        race.Subscribe(behemoth);
+        race.Subscribe(behemoth2);
+        Console.WriteLine(race.ToString());
+        Console.WriteLine(race);
     }
 }

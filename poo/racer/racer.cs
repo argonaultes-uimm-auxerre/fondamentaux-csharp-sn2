@@ -74,7 +74,7 @@ class Race
 {
     private Track Track;
     private int NbLaps;
-    private HashSet<Vehicle> Ships;
+    private ISet<Vehicle> Ships;
 
     public Race(Track track, int nbLaps)
     {
@@ -86,6 +86,20 @@ class Race
     public void Subscribe(Vehicle ship)
     {
         this.Ships.Add(ship);
+    }
+
+    public Vehicle GetFirst()
+    {
+        Vehicle result = null;
+        if (this.Ships.Count >= 1)
+        {
+            this.Ships.TryGetValue(new ShipBoosted("", 0, ""), result);
+        }
+        else
+        {   
+            return null;            
+        }
+        
     }
 
     public override string ToString()
@@ -108,6 +122,7 @@ class Test
         var behemoth2 = new ShipSnail("behemoth2", 10, "blue");
         Console.WriteLine(behemoth);
         Console.WriteLine(behemoth.ToString());
+
 
     }
 }

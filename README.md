@@ -151,6 +151,15 @@ Pour la création d'applications dans différents formats, voir la [documentatio
 
 Et pour aller plus dans l'utilisation de solutions C# dans VS Code / Codium, utiliser l'extension jakubkozera.csharp-dev-tools
 
+KISS : Keep It Simple and Stupid
+
+### SOLID
+
+**S**ingle Responsability : Une classe doit avoir une seule et unique raison d'être modifiée.
+
+**O**pened to Extension, Closed to Modification (Opened-Closed)
+
+
 ## Suite
 
 Nous créons des applications basées sur un projet (Project-based apps) : `csproj`
